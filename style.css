@@ -603,6 +603,12 @@ form button {
     color: #5E6282;
 }
 
+.site {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
 .list h5 {
     margin: 20px auto;
     margin-bottom: 30px;
@@ -1162,9 +1168,10 @@ form button {
         font-size: 40px;
         line-height: 45px;
     }
+
     .container {
-    justify-content: start;
-}
+        justify-content: start;
+    }
 
     .container-text h3 {
         font-size: 16px;
@@ -1207,9 +1214,10 @@ form button {
         font-size: 16px;
         line-height: 23px;
     }
+
     .other-card {
-    right: 0%;
-}
+        right: 0%;
+    }
 
     .testimonials>p:last-child {
         text-align: center;
