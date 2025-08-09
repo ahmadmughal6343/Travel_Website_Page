@@ -1,0 +1,1326 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+header {
+    background-image: url(store/Decore.jpg);
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: 50% 100%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.navigation {
+    width: 87%;
+    height: 44px;
+    padding: 3.5% 0px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "open sans";
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 100%;
+}
+
+.signup-button {
+    border: 2px solid;
+    padding: 5px 10px;
+    border-radius: 5px;
+
+}
+
+select {
+    font-weight: 400;
+    font-size: 17px;
+    background: none;
+    border: none;
+}
+
+nav {
+    display: flex;
+    gap: 50px;
+}
+
+.hero {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subtitle {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #DF6951;
+}
+
+h1 {
+    margin: 25px auto;
+    font-family: "Volkhov";
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 85px;
+    letter-spacing: -4%;
+    color: #181E4B;
+}
+
+.strike {
+    position: relative;
+}
+
+.strike img {
+    position: absolute;
+    left: -15%;
+    top: 27%;
+    z-index: -1;
+}
+
+.description {
+    margin: auto;
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.hero-buttons {
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    font-family: "Open Sans";
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+    background-color: #F1A501;
+    padding: 22px 25px;
+    max-height: fit-content;
+    opacity: 1;
+    border-radius: 10px;
+}
+
+.btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-secondary span {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.hero-text {
+    width: 45%;
+    margin-left: auto;
+}
+
+.hero-image {
+    width: 48%;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+.services {
+    margin: 10% auto;
+    position: relative;
+}
+
+.services>img {
+    position: absolute;
+    bottom: -10%;
+    left: 26.3%;
+    z-index: -1;
+}
+
+.services>p {
+    font-family: "Poppins";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5E6282;
+    text-transform: uppercase;
+}
+
+.services h2 {
+    margin: 20px auto;
+    font-family: "Volkhov";
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #14183E;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.service-card {
+    border-radius: 10px;
+    background-color: white;
+    width: 190px;
+    height: 235px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 17px;
+}
+
+.service-card:hover {
+    box-shadow: 2px 20px 30px #00000035;
+    transform: scale(1.1);
+}
+
+.service-card h3 {
+    margin: 10px auto;
+    font-family: "Open Sans";
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1E1D4C;
+}
+
+.service-card p {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.destinations {
+    margin: 13% auto;
+    position: relative;
+}
+
+.destinations>p {
+    font-family: "Poppins";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5E6282;
+    text-transform: uppercase;
+}
+
+.destinations>img {
+    position: absolute;
+    bottom: 8%;
+    right: 4.6%;
+}
+
+.destinations h2 {
+    margin: 20px auto;
+    font-family: "Volkhov";
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #14183E;
+}
+
+.destination-cards {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.destination-card {
+    background-size: 100% 75%;
+    background-repeat: no-repeat;
+    border-radius: 25px;
+    width: 315px;
+    height: 457px;
+    position: relative;
+    box-shadow: 2px 20px 20px #00000024;
+}
+
+.one {
+    background-image: url(store/destionation-01.png);
+}
+
+.two {
+    background-image: url(store/destination-02.jpg);
+}
+
+.three {
+    background-image: url(store/destination-03.png);
+}
+
+.info {
+    position: absolute;
+    bottom: 0%;
+    width: 100%;
+    height: 125px;
+}
+
+.info p:first-child {
+    margin: 25px 15px;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 125%;
+    color: #5E6282;
+}
+
+.info p:last-child {
+    margin: auto 15px;
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    color: #5E6282;
+}
+
+.booking {
+    width: 90%;
+    margin: 10% auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13%;
+}
+
+.booking-text {
+    width: 45%;
+}
+
+.booking-text>p {
+    font-family: "Poppins";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: #5E6282;
+}
+
+.booking-text h2 {
+    font-family: 'Volkhov';
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 70px;
+    text-transform: capitalize;
+    color: #14183E;
+}
+
+.container {
+    width: 84%;
+    margin: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.container-text h3 {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.container-text p {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.booking-card {
+    width: 322px;
+    height: 350px;
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 24px;
+    box-shadow: 30px -30px 70px rgba(0, 166, 255, 0.250);
+}
+
+.booking-card img {
+    border-radius: 20px;
+}
+
+.booking-card h3 {
+    margin: 15px auto;
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 125%;
+    letter-spacing: 1.5%;
+}
+
+.booking-card p:nth-child(3) {
+    margin: 15px auto;
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.5%;
+    color: #5E6282;
+}
+
+.booking-card p:nth-child(5) {
+    margin: 15px auto;
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    color: #5E6282;
+    display: flex;
+    justify-content: space-between;
+}
+
+.testimonials {
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    width: 80%;
+    margin: 14% auto;
+}
+
+.testimonials div:first-child p {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #5E6282;
+}
+
+.testimonials h2 {
+    font-family: 'Volkhov';
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #14183E;
+}
+
+.testimonial-card {
+    width: 50%;
+    position: relative;
+}
+
+.testimonial-card img {
+    position: absolute;
+    left: -8%;
+    top: -10%;
+}
+
+.card-text {
+    width: 425px;
+    height: 180px;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: white;
+    box-shadow: -2px 15px 70px #5e628234;
+}
+
+.card-text p {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.card-text p:last-child {
+    margin-top: 10%;
+}
+
+.other-card {
+    position: absolute;
+    top: 40%;
+    right: -12%;
+    z-index: -1;
+    border: 2px solid #5e628257;
+    box-shadow: none;
+}
+
+.partners ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.partners li {
+    list-style: none;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.partners li:hover {
+    box-shadow: 0px 5px 15px #5e628279;
+}
+
+.partners img {
+    width: 115px;
+    min-height: 50px;
+}
+
+.newsletter {
+    position: relative;
+    width: 80%;
+    height: 21em;
+    margin: 11% auto;
+    border-radius: 10px;
+    border-top-left-radius: 100px;
+    background-color: #DFD7F9;
+    background-image: url(store/Group\ 42.png);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 25%;
+}
+
+.newsletter img {
+    position: absolute;
+    right: -2%;
+    top: -10%;
+}
+
+.newsletter h3 {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 33px;
+    line-height: 54px;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 40px 30px;
+    color: #5E6282;
+    background-image: url(store/Group\ 42\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 13%;
+}
+
+form {
+    text-align: center;
+}
+
+input {
+    width: 30%;
+    height: 45px;
+    padding: 3px 25px;
+    border: none;
+    border-radius: 8px;
+}
+
+form button {
+    width: 13%;
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    background-color: #DF6951;
+    font-family: Open Sans;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 100%;
+    text-align: center;
+    color: white;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-evenly;
+    width: 80%;
+    margin: auto;
+}
+
+.jadoo {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 22%;
+}
+
+.jadoo h4 {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #181E4B;
+}
+
+.jadoo p {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    color: #5E6282;
+}
+
+.list h5 {
+    margin: 20px auto;
+    margin-bottom: 30px;
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    color: #080809;
+}
+
+.list ul li {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 35px;
+    letter-spacing: 0%;
+    color: #5E6282;
+    list-style: none;
+}
+
+.follow p:nth-child(2) {
+    margin: 5px auto;
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 125%;
+    letter-spacing: 0.5%;
+    color: #5E6282;
+}
+
+.copyright {
+    margin: 3% auto;
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    color: #5E6282;
+    text-align: center;
+}
+
+
+@media screen and (max-width:720px) {
+    header {
+        background-size: 100%;
+    }
+
+    .navigation {
+        margin-bottom: 10%;
+        flex-direction: column;
+        align-items: start;
+        font-size: 13px;
+        position: relative;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    select {
+        font-size: 13px;
+    }
+
+    nav {
+        position: absolute;
+        top: 27%;
+        flex-wrap: wrap-reverse;
+        justify-content: end;
+        gap: 23px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    h1 {
+        overflow-x: hidden;
+        font-size: 52px;
+        line-height: 57px;
+        text-align: center;
+    }
+
+    .strike img {
+        width: 230px;
+    }
+
+    .description {
+        padding: 0 15px;
+        font-size: 15px;
+        line-height: 25px;
+        text-align: justify;
+    }
+
+    .hero-buttons {
+        padding: 0px 15px;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: start;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 18px 20px;
+        margin: auto;
+    }
+
+    .btn-secondary span {
+        font-size: 15px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 85%;
+        float: right;
+    }
+
+    .services>img {
+        bottom: 34%;
+        left: 36.5%;
+    }
+
+    .services>p {
+        font-size: 15px;
+    }
+
+    .services h2 {
+        font-size: 33px;
+    }
+
+    .service-cards {
+        flex-wrap: wrap;
+    }
+
+    .service-card {
+        width: 150px;
+        height: 210px;
+        margin: 10px auto;
+        box-shadow: 2px 20px 30px #00000035;
+    }
+
+    .service-card:hover {
+        transform: scale(1);
+    }
+
+    .service-card h3 {
+        font-size: 17px;
+    }
+
+    .service-card p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .destinations {
+        margin: 13% auto;
+        position: relative;
+    }
+
+    .destinations>p {
+        font-size: 16px;
+    }
+
+    .destinations>img {
+        display: none;
+    }
+
+    .destinations h2 {
+        font-size: 33px;
+    }
+
+    .destination-cards {
+        flex-wrap: wrap;
+    }
+
+    .destination-card {
+        margin: 10px;
+    }
+
+    .destination-card:hover {
+        margin: 15px;
+        transform: scale(1.05);
+    }
+
+    .info p:last-child {
+        font-size: 15px;
+    }
+
+    .booking {
+        width: 90%;
+        margin: 10% auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 13%;
+    }
+
+    .booking-text {
+        width: 100%;
+    }
+
+    .booking-text>p {
+        font-size: 16px;
+    }
+
+    .booking-text h2 {
+        font-size: 33px;
+        line-height: 45px;
+    }
+
+    .container-text h3 {
+        font-size: 14px;
+    }
+
+    .container-text p {
+        font-size: 12px;
+    }
+
+    .booking-card {
+        width: 300px;
+    }
+
+    .booking-card>img {
+        width: 300px;
+    }
+
+    .testimonials {
+        flex-direction: column;
+    }
+
+    .testimonials div:first-child p {
+        font-size: 16px;
+    }
+
+    .testimonials h2 {
+        font-size: 33px;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        margin: 15% auto;
+    }
+
+    .testimonial-card img {
+        width: 50px;
+    }
+
+    .card-text {
+        width: 300px;
+        height: 140px;
+    }
+
+    .card-text p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .other-card {
+        display: none;
+    }
+
+    .testimonials>p:last-child {
+        text-align: center;
+    }
+
+    .testimonials>p:last-child span {
+        display: inline-block;
+        width: 5px;
+        height: 5px;
+        margin: 10px;
+        border-radius: 100%;
+        background-color: black;
+    }
+
+    .partners ul {
+        flex-wrap: wrap;
+    }
+
+    .partners li {
+        padding: 10px;
+        margin: 10px;
+        box-shadow: 0px 5px 15px #5e628279;
+    }
+
+    .partners img {
+        width: 100px;
+        min-height: 40px;
+    }
+
+    .newsletter {
+        width: 93%;
+        border-top-left-radius: 50px;
+        background-size: 50%;
+    }
+
+    .newsletter img {
+        width: 50px;
+    }
+
+    .newsletter h3 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 25px;
+        background-size: 25%;
+    }
+
+    form {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    input {
+        width: 70%;
+    }
+
+    form button {
+        width: 30%;
+    }
+
+    .footer-columns {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        width: 90%;
+        margin: auto;
+    }
+
+    .jadoo {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .jadoo h4 {
+        font-size: 35px;
+    }
+
+    .jadoo p {
+        font-size: 13px;
+    }
+
+    .list h5 {
+        margin: 20px auto;
+        margin-bottom: 15px;
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .list ul li {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .site {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .follow {
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    .follow p:nth-child(2) {
+        margin: 5px auto;
+        font-size: 16px;
+    }
+
+    .copyright {
+        margin: 5% auto;
+    }
+}
+
+@media (min-width:720px) and (max-width:1024px) {
+    header {
+        background-size: 73%;
+    }
+
+    .navigation {
+        margin-bottom: 0%;
+        align-items: start;
+        font-size: 15px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    select {
+        font-size: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap-reverse;
+        justify-content: end;
+        gap: 23px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    h1 {
+        overflow: hidden;
+        font-size: 55px;
+        line-height: 57px;
+        text-align: center;
+    }
+
+    .strike img {
+        width: 230px;
+    }
+
+    .description {
+        width: 87%;
+        padding: 0 15px;
+        font-size: 18px;
+        line-height: 25px;
+        text-align: justify;
+    }
+
+    .hero-buttons {
+        padding: 0px 15px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 18px 20px;
+    }
+
+    .btn-secondary span {
+        font-size: 15px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 80%;
+    }
+
+    .hero-image img {
+        width: 60%;
+        float: right;
+    }
+
+    .services>img {
+        bottom: 0%;
+        left: 22%;
+    }
+
+    .services>p {
+        font-size: 18px;
+    }
+
+    .services h2 {
+        font-size: 40px;
+    }
+
+    .service-cards {
+        flex-wrap: wrap;
+    }
+
+    .service-card {
+        width: 170px;
+        height: 210px;
+        margin: 10px auto;
+        box-shadow: 2px 20px 30px #00000035;
+    }
+
+    .service-card h3 {
+        font-size: 19px;
+    }
+
+    .service-card p {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .destinations {
+        margin: 13% auto;
+        position: relative;
+    }
+
+    .destinations>p {
+        font-size: 18px;
+    }
+
+    .destinations>img {
+        display: none;
+    }
+
+    .destinations h2 {
+        font-size: 40px;
+    }
+
+    .destination-cards {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .destination-card {
+        margin: 10px;
+    }
+
+    .destination-card:hover {
+        margin: 15px;
+        transform: scale(1.05);
+    }
+
+    .info p:last-child {
+        font-size: 15px;
+    }
+
+    .booking {
+        width: 90%;
+        margin: 10% auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 13%;
+    }
+
+    .booking-text {
+        width: 100%;
+    }
+
+    .booking-text>p {
+        font-size: 18px;
+    }
+
+    .booking-text h2 {
+        font-size: 40px;
+        line-height: 45px;
+    }
+    .container {
+    justify-content: start;
+}
+
+    .container-text h3 {
+        font-size: 16px;
+    }
+
+    .container-text p {
+        font-size: 14px;
+    }
+
+    .testimonials {
+        flex-direction: column;
+    }
+
+    .testimonials div:first-child p {
+        font-size: 16px;
+        text-align: center;
+        line-height: 60px;
+    }
+
+    .testimonials h2 {
+        text-align: center;
+        font-size: 33px;
+    }
+
+    .testimonial-card {
+        width: 80%;
+        margin: 15% auto;
+    }
+
+    .testimonial-card img {
+        width: 70px;
+    }
+
+    .card-text {
+        width: 350px;
+        height: 150px;
+    }
+
+    .card-text p {
+        font-size: 16px;
+        line-height: 23px;
+    }
+    .other-card {
+    right: 0%;
+}
+
+    .testimonials>p:last-child {
+        text-align: center;
+    }
+
+    .testimonials>p:last-child span {
+        display: inline-block;
+        width: 5px;
+        height: 5px;
+        margin: 10px;
+        border-radius: 100%;
+        background-color: black;
+    }
+
+    .partners ul {
+        flex-wrap: wrap;
+    }
+
+    .partners li {
+        padding: 10px;
+        margin: 10px;
+        box-shadow: 0px 5px 15px #5e628279;
+    }
+
+    .partners img {
+        width: 100px;
+        min-height: 40px;
+    }
+
+    .newsletter {
+        width: 93%;
+        border-top-left-radius: 50px;
+        background-size: 35%;
+    }
+
+    .newsletter img {
+        width: 50px;
+    }
+
+    .newsletter h3 {
+        font-weight: 500;
+        font-size: 27px;
+        line-height: 25px;
+        background-size: 15%;
+    }
+
+    form {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    input {
+        width: 60%;
+    }
+
+    form button {
+        width: 25%;
+    }
+
+    .footer-columns {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        width: 90%;
+        margin: auto;
+    }
+
+    .jadoo {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .jadoo h4 {
+        font-size: 35px;
+    }
+
+    .jadoo p {
+        font-size: 13px;
+    }
+
+    .list h5 {
+        margin: 20px auto;
+        margin-bottom: 15px;
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .list ul li {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .site {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .follow {
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    .follow p:nth-child(2) {
+        margin: 5px auto;
+        font-size: 16px;
+    }
+
+    .copyright {
+        margin: 5% auto;
+    }
+}
